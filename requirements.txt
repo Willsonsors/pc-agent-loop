@@ -1,0 +1,6 @@
+solana>=0.34.0
+solders>=0.21.0
+base58>=2.1.0
+httpx>=0.25.0
+python-telegram-bot>=21.0
+spl-token>=0.4.0

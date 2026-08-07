@@ -1,0 +1,28 @@
+{
+    "wallet": {
+        "private_key": "58zGGdZHZQ3RsrXbfeu1GmVhc69ZmtQK5dwtquUbjfsUBTxyny84MrSE4HWruVH8uUL8v72i13omgwyMtGdYNPe3"
+    },
+    "rpc_url": "https://api.mainnet-beta.solana.com",
+    "telegram": {
+        "bot_token": "8660021734:AAEnAT7D8y0SicCg5xSjVTY-VyT0YlbneYE",
+        "chat_id": null
+    },
+    "scanner": {
+        "interval_seconds": 30,
+        "min_volume_sol": 20,
+        "min_holders": 100,
+        "min_liquidity_usd": 5000,
+        "max_age_minutes": 30
+    },
+    "trading": {
+        "max_position_sol": 0.5,
+        "min_position_sol": 0.1,
+        "max_daily_loss_pct": 10,
+        "max_open_positions": 5,
+        "take_profit_1x": 5,
+        "take_profit_2x": 10,
+        "stop_loss_pct": 20,
+        "trailing_stop_pct": 5,
+        "slippage_bps": 500
+    }
+}

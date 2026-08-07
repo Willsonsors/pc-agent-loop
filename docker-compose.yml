@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  solana-trader:
+    build: .
+    container_name: solana-memecoin-trader
+    restart: unless-stopped
+    volumes:
+      - ./config.json:/app/config.json
+      - ./bot.log:/app/bot.log
+    environment:
+      - PYTHONUNBUFFERED=1
